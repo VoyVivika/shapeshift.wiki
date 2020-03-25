@@ -11,7 +11,7 @@ First off let's get familiar with the keyboard controls.
 Before we get into how to Rotate the Camera let's get familiar with the interface.
 
 # The Interface
-![interface.png](https://i.imgur.com/nRi7Uu7.png "Interface")
+![interface.png](https://i.imgur.com/TVSG6HR.png)
 
 * **Create Objects** Clicking this opens a menu to create objects.
 
@@ -134,3 +134,7 @@ To Edit Tags Click on the Tag Icon and a popup window will show up, allowing you
 # Saving & Loading
 
 Saving & Loading is Really Simple. To Save, you click the Save Icon, the program will then begin compiling the save data and then you will be prompted to save the file. Save files will always have .S2M applied to the end, you cannot change this. Loading you are prompted to open a file. You can only load .S2M files in Shapeshift. Once you select a .S2M file it will load the file and begin working on the saved objects.
+
+# Exporting
+
+Shapeshift Exported Model (STEM) Files are Game Ready Model Files for use within P3D Games. These do not any data for Points, instead they only contain shapes (Tris, Quads, Boxes, Spheres, and Cylinders), Coordinates for the points are stored within the Shape data (much like how P3D already handles this).
