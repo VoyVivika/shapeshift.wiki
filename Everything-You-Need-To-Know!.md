@@ -11,7 +11,7 @@ First off let's get familiar with the keyboard controls.
 Before we get into how to Rotate the Camera let's get familiar with the interface.
 
 # The Interface
-![interface.png](https://i.imgur.com/TVSG6HR.png)
+![interface.png](https://i.imgur.com/ChHrC6l.png)
 
 * **Create Objects** Clicking this opens a menu to create objects.
 
@@ -20,6 +20,8 @@ Before we get into how to Rotate the Camera let's get familiar with the interfac
 * **Load/Open** This opens an already saved S2M file
 
 * **Info** This opens the Splash Screen to allow you to check for updates and so on.
+
+* **Export** This exports your work as a Shapeshift Exported Model (STEM) file.
 
 * **Import Textures** Import Textures from a Texture Set.
 
