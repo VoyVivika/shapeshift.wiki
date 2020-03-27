@@ -92,7 +92,7 @@ Directly Input a Number to set the Transform type to.
 
 Applies the current Number in the Axis Input to the Transform type.
 
-# Polygons
+## Polygons
 
 ![Polygons](https://i.imgur.com/JsfgDz0.png)
 
