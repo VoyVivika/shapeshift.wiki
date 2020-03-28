@@ -62,11 +62,15 @@ The Distance before objects begin to fade out. Lower = Objects fade sooner.
 
 Points Only Contain the Axis Transforms. Primitives contain everything in the following Image.
 
-![Primitives](https://i.imgur.com/SytUjeb.png)
+![Primitives](https://i.imgur.com/FPLeYLx.png)
 
 * Obstacle Type Selector
 
 This allows you to Select the Obstacle Type (None, Obstacle (Stops you if you collide with it at all), Slope (Can move on depending on Angle))
+
+* Pivot Point Buttons
+
+This is a system where Objects in your Game will rotate around a point. Copy a Point's Value to be able to set it as the pivot point. This does not allow you to rotate these around points in the Editor, only within your own game.
 
 * Apply Selected Material Button
 
@@ -94,18 +98,24 @@ Applies the current Number in the Axis Input to the Transform type.
 
 ## Polygons
 
-![Polygons](https://i.imgur.com/JsfgDz0.png)
+![Polygons](https://i.imgur.com/clMGbuE.png)
 
 Items Repeated from Primitives will not be listed here, scroll back up to Primitives to see them.
 
-* Point Selections
+* Select Point
 
-Allows you to select the points of the Polygon from within the Polygon itself.
+Allows you to select the points of the Polygon from within the Polygon's Editor.
 
 3 will be listed if it's a Tri, 4 will be listed if it's a Quad.
 
-* Texture Rotation/Point Cycle
+* Set Point
+
+Copy the Value of a Point and you can set a new point to the Polygon. 3 if it's a Tri, 4 if it's a Quad.
+
+* Cycle Points (Rotate Texture)
 
 This cycles through the points, Cycling them through the object. Because of how Textures work in P3D this also Rotates the Texture.
+
+Here's an Example with a Tri.
 
 ![Point Cycle Explained](https://i.imgur.com/5nN33mP.png)
