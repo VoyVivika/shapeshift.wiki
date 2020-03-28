@@ -28,7 +28,7 @@ This Exports your Project as a Shapeshift Game Ready Model (SGRM) for use in gam
 
 Imports supported Model Formats. This Includes:
 
-T-Mesh Files
+Exported T-Mesh Files
 
 * Material Sidebar
 
