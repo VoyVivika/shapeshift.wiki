@@ -37,11 +37,13 @@ Polygons always position their Points at Point Objects. In Shapeshift 1 This was
 ### Tri
 
 ![Tri](https://i.imgur.com/mBjnsmK.png)
+
 A 3 Sided Polygon. Very Simple.
 
 ### Quad
 
 ![Quad](https://i.imgur.com/EwZM84u.png)
+
 A 4 Sided Polygon. Quads must be convex at all 4 points, making them harder to work with in comparison to Tris.
 
 ## Creating
