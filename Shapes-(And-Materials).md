@@ -10,14 +10,17 @@ P3D Making use of Limited Pixel Shader Capabilities has Primatives which help wi
 ## Creating
 In Shapeshift 2.1 and above there is a Requirement to have a Material Created and Selected.
 
-![Material Sidebar](https://i.imgur.com/QBYwrUI.png)
+![Material Sidebar](https://i.imgur.com/sWlQQ6M.png)
 To Create a Material you must
 1. Input a Name into the _**Material Name Input**_.
 2. Click on a Color in the Color Selector.
+3. Click on the Add Material (Plus) Button.
 
-Once a Material is Created it's Name cannot be edited and it cannot be deleted.
+You can delete the Selected Material by Pressing the Delete Material (Trash Can) button under the color selector.
 
-To Select a Material, Click on it in the _**List of Materials**_.
+You can Update the name by inputting text into the Material Name Box and pressing the Update Name button.
+
+To Select a Material, Click on it in the _**List of Materials**_. Creating a Material will automatically select it for you.
 
 Clicking on the Color Selector with the Material Name Input empty and a Material Selected will change the color of the current Material.
 
