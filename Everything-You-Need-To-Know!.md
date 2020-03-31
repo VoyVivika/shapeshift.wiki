@@ -6,6 +6,8 @@
 
 * **E** moves you Down.
 
+* Click and Hold the Left Mouse Button on the Camera Icon in the Bottom Left Corner to Rotate your Camera View.
+
 Visit the Following Pages
 * [Interface](Interface)
 * [Shapes (And Materials)](Shapes-(And-Materials))
