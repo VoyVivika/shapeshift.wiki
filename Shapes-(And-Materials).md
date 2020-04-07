@@ -11,6 +11,8 @@ P3D Making use of Limited Pixel Shader Capabilities has Primatives which help wi
 In Shapeshift 2.1 and above there is a Requirement to have a Material Created and Selected.
 
 ![Material Sidebar](https://i.imgur.com/sWlQQ6M.png)
+
+(Material Colors were updated to change colors around, remove colors, and include more colors.)
 To Create a Material you must
 1. Input a Name into the _**Material Name Input**_.
 2. Click on a Color in the Color Selector.
