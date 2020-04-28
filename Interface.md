@@ -2,7 +2,7 @@ The Interface is the Set of Buttons, Icons, Text, ETC. that house all of Shapesh
 
 # Main Interface
 
-![Interface](https://i.imgur.com/z2f2gWy.png)
+![Interface](https://i.imgur.com/iF3YP9q.png)
 
 * Create Objects
 
@@ -34,14 +34,6 @@ Exported T-Mesh Files
 
 See the Shapes And Materials Page
 
-* Mouse Look
-
-Click and Hold on this to Rotate the Camera
-
-* Deselect
-
-Deselects currently selected objects (Points, Shapes, etc.)
-
 * 3D Object Counts
 
 Displays the 3D Objects used by P3D Including the Grid Floor, Polygons, Primitives, and Points.
@@ -55,6 +47,26 @@ Smooths the Textures (Provides a look similar to Nintendo 64 Graphics)
 * Depth
 
 The Distance before objects begin to fade out. Lower = Objects fade sooner.
+
+## Misc Stuff
+
+![Misc Stuff](https://i.imgur.com/0h4GJPX.png)
+
+* Mouse Look
+
+Click and Hold on this to Rotate the Camera
+
+* Deselect
+
+Deselects currently selected objects (Points, Shapes, Dummy, etc.)
+
+* Delete
+
+Deletes currently selected object (Point, Shape, Dummy, etc.)
+
+* Duplicate
+
+Makes a direct copy of the currently selected object (does not copy tags)
 
 # Shape Interface
 
