@@ -8,7 +8,7 @@ Shapeshift 2 Model Format (S2M, not to be confused with S3M Module Music Files) 
 
 The Format is used to contain all of the content Shapeshift itself saves with Projects such as: Points, Shapes, Materials, etc.
 
-This format updates with every new version and may end up having Compatibility issues down the line, there are Pages on the Wiki explaining how to manually update your files so they will be close to completely compatible with newer versions of the Program.
+This format updates with every new version and may end up having Compatibility issues down the line, after such a change a the previous version's format will be available from the Import option.
 
 # Shapeshift Game Ready Model (SGRM)
 
