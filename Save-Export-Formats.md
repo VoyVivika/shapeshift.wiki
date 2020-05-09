@@ -4,7 +4,7 @@ These files are stored as Plain Text.
 
 # Shapeshift 2 Model (S2M)
 
-Shapeshift 2 Model Format (S2M) is Shapeshift's Primary Save Format. It is not intended for use within games.
+Shapeshift 2 Model Format (S2M) is Shapeshift's Primary Save Format. It is not intended for use within games. (but if you so wish, you may attempt to create or modify the loader from Shapeshift)
 
 The Format is used to contain all of the content Shapeshift itself saves with Projects such as: Points, Shapes, Materials, etc.
 
