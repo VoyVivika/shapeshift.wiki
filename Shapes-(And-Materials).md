@@ -22,6 +22,8 @@ You can delete the Selected Material by Pressing the Delete Material (Trash Can)
 
 You can Update the name by inputting text into the Material Name Box and pressing the Update Name button.
 
+You can Move a Material Up and Down the list by clicking on the corresponding direction button. (Note: Due to Limitations, colors will not follow their material)
+
 To Select a Material, Click on it in the _**List of Materials**_. Creating a Material will automatically select it for you.
 
 Clicking on the Color Selector with the Material Name Input empty and a Material Selected will change the color of the current Material.
