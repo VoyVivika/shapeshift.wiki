@@ -110,9 +110,23 @@ Applies the current Number in the Axis Input to the Transform type.
 
 ## Polygons
 
-![Polygons](https://i.imgur.com/clMGbuE.png)
+![Polygons](https://i.imgur.com/3QPFGyF.png)
 
-Items Repeated from Primitives will not be listed here, scroll back up to Primitives to see them.
+* Obstacle Type
+
+The Type of Obstacle the object is. (None for no Collision, Obstacle for stop on collide, Slope for walk on)
+
+* Apply Selected Material
+
+Applies the Currently Selected Material to the currently selected Polygon.
+
+* Cull Backface
+
+Disables rendering on the back side of the polygon (improves performance)
+
+* Flip
+
+Flips points to the opposite points (use this if the polygon is invisible on the side you want it visible)
 
 * Select Point
 
