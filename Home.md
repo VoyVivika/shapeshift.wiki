@@ -9,4 +9,7 @@ It is Recommended not to Download Source.zip from the release page, instead go t
 * [Shapes (and Materials)](https://github.com/VoyVivika/shapeshift/wiki/Shapes-(And-Materials))
 * [Points](https://github.com/VoyVivika/shapeshift/wiki/Points)
 * [Dummy](https://github.com/VoyVivika/shapeshift/wiki/Dummy)
-##
+## Interface
+* [General Interface](https://github.com/VoyVivika/shapeshift/wiki/Interface)
+* [Import](https://github.com/VoyVivika/shapeshift/wiki/Import)
+* [Save & Export Formats](https://github.com/VoyVivika/shapeshift/wiki/Save-Export-Formats)
