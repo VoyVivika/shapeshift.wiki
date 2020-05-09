@@ -74,9 +74,9 @@ Makes a direct copy of the currently selected object (does not copy tags)
 
 Points Only Contain the Axis Transforms. Primitives contain everything in the following Image.
 
-![Primitives](https://i.imgur.com/FPLeYLx.png)
+![Primitives](https://i.imgur.com/U8hJYw9.png)
 
-* Obstacle Type Selector
+* Obstacle Type
 
 This allows you to Select the Obstacle Type (None, Obstacle (Stops you if you collide with it at all), Slope (Can move on depending on Angle))
 
@@ -84,9 +84,9 @@ This allows you to Select the Obstacle Type (None, Obstacle (Stops you if you co
 
 This is a system where Objects in your Game will rotate around a point. Copy a Point's Value to be able to set it as the pivot point. This does not allow you to rotate these around points in the Editor, only within your own game.
 
-* Apply Selected Material Button
+* Apply Selected Material
 
-Self Explanatory
+Applies the Currently Selected Material to the currently selected Primitive.
 
 * Transform Types
 
@@ -114,7 +114,7 @@ Applies the current Number in the Axis Input to the Transform type.
 
 * Obstacle Type
 
-The Type of Obstacle the object is. (None for no Collision, Obstacle for stop on collide, Slope for walk on)
+This allows you to Select the Obstacle Type (None, Obstacle (Stops you if you collide with it at all), Slope (Can move on depending on Angle))
 
 * Apply Selected Material
 
