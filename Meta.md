@@ -1,4 +1,4 @@
-# **Please Note: This Documentation is for a Feature that May or May Not be included within an Upcoming Version of the Software. Please do not take this page as anything definitive.**
+# **Please Note: This Documentation is for a Feature that Will Be Included in a Future Version of Shapeshift**
 
 Meta is a feature introduced in Shapeshift 2.3
 
@@ -15,6 +15,8 @@ DMF is a Very Basic Text Based Data Format Designed Very Specifically for Clickt
 All Meta Data must always begin with [meta] at the start of the data to signal to the loader that Meta Data is now being read.
 
 DMF relies on Line Breaks/New Lines, it reads each line of text sequentially and will sequentially ignore each character of the Meta Line
+
+DMF is intended to be Read Only.
 
 ## Data Types
 
@@ -39,9 +41,12 @@ In Order to Avoid Instances of Multiple DMF Group Objects having the same names 
 
 Strings contain text, objects such as dummys contain an abundance of strings. Strings are signaled with `s'`.
 
+There is a Maximum of 16 Strings Per Group.
+
 ### Values
 
 Values contain integers or floats. Values are signaled with `v'`.
+There is a Maximum of 16 Values Per Group.
 
 ### Comments
 
