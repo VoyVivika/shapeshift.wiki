@@ -22,7 +22,6 @@ DMF has 3 Data Types
 * Groups
 * String
 * Value
-* Boolean
 * Comments
 
 Variables are stored sequentially within a "DMF Group" Object. Each Type of Data Requires it's own line.
@@ -43,10 +42,6 @@ Strings contain text, objects such as dummys contain an abundance of strings. St
 ### Values
 
 Values contain integers or floats. Values are signaled with `v'`.
-
-### Booleans
-
-Booleans contain either a 0 or a 1 (off or on). Booleans are signaled with `b'`
 
 ### Comments
 
