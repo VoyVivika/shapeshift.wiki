@@ -1,18 +1,16 @@
-# **Please Note: This Documentation is for a Feature that Will Be Included in a Future Version of Shapeshift**
-
 Meta is a feature introduced in Shapeshift 2.3
 
 Meta is data that is appended to the end of an SGRM file.
 
 While developers may modify the Loader and make use of their own format or an existing format and are encouraged to if they so need or desire, The Shapeshift Loader comes with it's own format for storing, and reading meta data.
 
-Going Forward for consistency sake we'll refer to this default format as "Default Meta Format" for the Format Itself and "Default Meta Data" for the Data Stored within the Format. These will be abbreviated
+All Meta Data must always begin with [meta] at the start of the data to signal to the loader that Meta Data is now being read.
+
+Going Forward for consistency sake we'll refer to this default format as "Default Meta Format" for the Format Itself and "Default Meta Data" for the Data Stored within the Format. These will be abbreviated.
 
 # Default Meta Format
 
-DMF is a Very Basic Text Based Data Format Designed Very Specifically for Clickteam Fusion 2.5
-
-All Meta Data must always begin with [meta] at the start of the data to signal to the loader that Meta Data is now being read.
+DMF is a Very Basic Text Based Data Format Designed Very Specifically for Clickteam Fusion 2.
 
 DMF relies on Line Breaks/New Lines, it reads each line of text sequentially and will sequentially ignore each character of the Meta Line
 
@@ -67,8 +65,6 @@ Comments are signaled with `//`
       v'276
       //example float
       v'52.34
-      //example boolean
-      b'1
       //and now we exit the groups
    <
 <
