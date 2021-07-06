@@ -2,9 +2,9 @@ Meta is a feature introduced in Shapeshift 2.3
 
 Meta is data that is appended to the end of an SGRM file.
 
-While developers may modify the Loader and make use of their own format or an existing format and are encouraged to if they so need or desire, The Shapeshift Loader comes with it's own format for storing, and reading meta data.
-
 All Meta Data must always begin with [meta] at the start of the data to signal to the loader that Meta Data is now being read.
+
+While developers may modify the Loader and make use of their own format or an existing format and are encouraged to if they so need or desire, The Shapeshift Loader comes with it's own format for storing, and reading meta data.
 
 Going Forward for consistency sake we'll refer to this default format as "Default Meta Format" for the Format Itself and "Default Meta Data" for the Data Stored within the Format. These will be abbreviated.
 
